@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Brycoin Wallet</title>
+  <style>
+    body {
+      background: radial-gradient(circle at top, #222, #000);
+      color: #f5f5f5;
+      font-family: "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    .wrapper {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: rgba(10, 10, 10, 0.9);
+      border-radius: 16px;
+      box-shadow: 0 0 40px rgba(255, 215, 0, 0.4);
+      border: 1px solid rgba(255, 215, 0, 0.6);
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      color: #ffd700;
+      text-shadow: 0 0 15px #ffd700, 0 0 30px #ff8c00;
+    }
+    h2 {
+      color: #ffdd88;
+      border-bottom: 1px solid rgba(255, 215, 0, 0.3);
+      padding-bottom: 4px;
+      margin-top: 24px;
+    }
+    .section {
+      margin-top: 16px;
+      padding: 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(40,40,40,0.9), rgba(20,20,20,0.9));
+      border: 1px solid rgba(255, 215, 0, 0.2);
+    }
+    label {
+      display: block;
+      margin: 6px 0 2px;
+      font-size: 0.9rem;
+      color: #ffddaa;
+    }
+    input {
+      width: 100%;
+      padding: 8px;
+      border-radius: 8px;
+      border: 1px solid #555;
+      background: #111;
+      color: #f5f5f5;
+    }
+    button {
+      margin-top: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      color: #111;
+      background: linear-gradient(135deg, #ffd700, #ff8c00);
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.7);
+      transition: transform 0.1s, box-shadow 0.1s;
+    }
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.9);
+    }
+    #balanceCard {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      border-radius: 12px;
+      background: radial-gradient(circle at left, #333, #111);
+      border: 1px solid rgba(255, 215, 0, 0.4);
+    }
+    #balanceValue {
+      font-size: 1.4rem;
+      color: #ffd700;
+      text-shadow: 0 0 10px #ffd700;
+    }
+    #log {
+      margin-top: 12px;
+      padding: 8px;
+      background: #050505;
+      border-radius: 8px;
+      border: 1px solid #333;
+      max-height: 160px;
+      overflow-y: auto;
+      font-size: 0.85rem;
+    }
+    .pill {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 215, 0, 0.15);
+      border: 1px solid rgba(255, 215, 0, 0.4);
+      font-size: 0.85rem;
+      margin-right: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <h1>Brycoin Wallet</h1>
+
+    <div class="section">
+      <h2>Login</h2>
+      <label>Username</label>
+      <input id="loginUser">
+      <label>Password</label>
+      <input id="loginPass" type="password">
+      <button id="loginBtn">Login</button>
+    </div>
+
+    <div class="section">
+      <h2>Register</h2>
+      <label>Username</label>
+      <input id="regUser">
+      <label>Password</label>
+      <input id="regPass" type="password">
+      <button id="regBtn">Register</button>
+    </div>
+
+    <div class="section">
+      <h2>Your Wallet</h2>
+      <div id="balanceCard">
+        <div>
+          <div class="pill">Brycoin Balance</div>
+          <div id="balanceValue">0.000000000000</div>
+        </div>
+        <div>
+          <div class="pill">Mining Key</div>
+          <div id="miningKey">none</div>
+          <div class="pill">Pool</div>
+          <div id="poolName">solo</div>
+        </div>
+      </div>
+      <button id="mineBtn">Open Gold Miner</button>
+    </div>
+
+    <div class="section">
+      <h2>Store — Golden Boost</h2>
+      <p>For <span class="pill">20,000 Bry</span> you get a <span class="pill">+25% reward boost</span> forever.</p>
+      <button id="bonusBtn">Buy 25% Bonus</button>
+    </div>
+
+    <div id="log"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

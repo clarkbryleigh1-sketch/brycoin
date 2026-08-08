@@ -1,0 +1,12 @@
+{
+  "name": "brycoin",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "better-sqlite3": "^13.0.3",
+    "express": "^4.18.2",
+    "npm": "^11.19.0",
+    "rebuild": "^0.1.2",
+    "sqlite3": "^5.1.6"
+  }
+}
